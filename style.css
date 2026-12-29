@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:#0f1420;color:#e8ecf4}
+header{padding:20px 24px 8px}h1{margin:0;font-size:30px}header p{color:#9fb0c9;margin:6px 0}
+.meter{background:#182136;border:1px solid #2a3857;border-radius:10px;padding:10px 14px;display:inline-block}
+main{display:grid;grid-template-columns:1.2fr 1fr .8fr;gap:16px;padding:16px 24px}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+.panel{background:#141c2e;border:1px solid #263354;border-radius:14px;padding:16px}
+.stream{min-height:300px;max-height:52vh;overflow:auto;display:flex;flex-direction:column;gap:8px}
+.msg{padding:9px 12px;border-radius:10px;max-width:92%}.you{background:#24406e;align-self:flex-end}.anchor-msg{background:#1d2a45;align-self:flex-start}
+.task{background:#1a2440;border:1px solid #2c3c63;border-radius:10px;padding:10px}
+.bar{height:6px;background:#0d1322;border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:#4da3ff;width:0;transition:width .3s}
+.row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}input[type=text],#text{flex:1;padding:10px;border-radius:9px;border:1px solid #33477a;background:#0d1322;color:#fff}
+button{background:#2b5cab;color:#fff;border:0;padding:10px 14px;border-radius:9px;cursor:pointer}button:hover{background:#3570cf}
+.small button{background:#223356;font-size:12px}label{display:block;margin:12px 0;color:#c6d3ea}.note{color:#8fa2c0;font-size:13px;line-height:1.5}
+.badge{font-size:11px;background:#2c3c63;padding:2px 7px;border-radius:20px;margin-left:6px}

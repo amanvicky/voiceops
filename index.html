@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VoiceOps — talk while it works</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>VoiceOps</h1><p>Talk while it works. Anchor answers now, producer runs tasks in the background. Based on X-Live (arXiv:2612.14829).</p>
+<div class="meter">Anchor latency <strong id="latency">—</strong> · Tasks running <strong id="running">0</strong> · Done <strong id="done">0</strong></div></header>
+<main>
+<section class="panel anchor"><h2>Anchor — dialogue</h2><div id="dialogue" class="stream"></div>
+<div class="row"><input id="text" placeholder="Type, or use the mic: 'research flights to Goa and set a timer for 2 minutes'">
+<button id="send">Send</button><button id="mic">🎙 Talk</button><button id="barge">Interrupt</button></div>
+<div class="row small"><button data-say="Research the top Hacker News stories and make a checklist for my morning">Try: research + checklist</button>
+<button data-say="Set a timer for 30 seconds">Try: timer</button>
+<button data-say="How much is the cheapest flight?">Ask for a number early</button>
+<button data-say="Status?">Status?</button></div></section>
+<section class="panel producer"><h2>Producer — background tasks</h2><div id="tasks" class="stream"></div></section>
+<aside class="panel"><h2>Settings</h2>
+<label>Voice <select id="voice"></select></label>
+<label>Rate <input type="range" id="rate" min="0.7" max="1.4" step="0.05" value="1"></label>
+<label><input type="checkbox" id="speak" checked> Speak anchor replies</label>
+<label><input type="checkbox" id="commit" checked> Commit policy — never state numbers/verdicts until a task result supports them</label>
+<h2>Transcript</h2><div class="row"><button id="copyMd">Copy Markdown</button><button id="dlJson">Download JSON</button></div>
+<p class="note">Speech uses your browser's Web Speech APIs where available; text always works. Research tasks fetch public APIs (Hacker News, GitHub) with no keys. Nothing is uploaded by VoiceOps itself.</p>
+</aside>
+</main>
+<script src="app.js"></script></body></html>
