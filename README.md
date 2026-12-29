@@ -70,3 +70,7 @@ theirs, cited above, not claimed here.
 - Background tasks run in the tab; closing it ends them.
 
 MIT licence. Built by Aman Elugam.
+
+## Source paper
+
+[X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents](https://arxiv.org/abs/2612.14829) — Hengtao Wu, Zhanxun Liu, Ningkai Wu, Yifan Duan, Xie Chen, arXiv:2612.14829. See [PAPER.md](PAPER.md). Clean-room build; simplifications stated above.
