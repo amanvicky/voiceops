@@ -1,0 +1,7 @@
+name: Bug report
+description: Something broke
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What happened, description: Browser, steps, expected vs actual. No recordings with personal data.}
+    validations: {required: true}

@@ -1,0 +1,7 @@
+name: Wrong verdict
+description: Anchor stated something a task result did not support
+body:
+  - type: textarea
+    id: what
+    attributes: {label: Transcript excerpt, description: The utterance, anchor reply, and task state at the time.}
+    validations: {required: true}
